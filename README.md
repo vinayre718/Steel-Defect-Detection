@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # Steel Surface Defect Detection
 
@@ -70,3 +71,7 @@ The trained U-Net model is required for defect predictions.
 
 ## Author
 Vinay V
+=======
+# Steel-Defect-Detection
+AI-Based Steel Surface Defect Detection using Deep Learning and U-Net with Streamlit. 
+>>>>>>> 542da213890499f2a85e0a7d6d8c351ef982d8db
